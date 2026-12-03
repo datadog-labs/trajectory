@@ -3,7 +3,7 @@
   "source": {
     "repository": "DataDog/trajectory",
     "path": "pricing/engine/ratecards",
-    "commit": "e719f10b9cfaa775c0aaf31e750afaa86ae4d76f"
+    "commit": "23cabfc4f3b956aa24f730660003522094d3e408"
   },
   "spec_version": "0.1.0",
   "files": [
@@ -112,8 +112,20 @@
       "sha256": "7cde03228d882779a89b5a0210c2a28f62078be0a0217772877c92e5d4ee0793"
     },
     {
+      "path": "cards/google.2026-11-10.card.json",
+      "sha256": "4304fc34dc34a08040247329930d7eb21623a6497ec6380ecd2153fcaa10f6dc"
+    },
+    {
+      "path": "cards/google.2026-11-12.card.json",
+      "sha256": "07b539ca17adbceef23884143c8745e8a77ca25df9fed257a63aef2e19156d72"
+    },
+    {
+      "path": "cards/google.2026-11-18.card.json",
+      "sha256": "59dcf473c73cfda7f528b4e1a277ddf9c75b7875a16cc78d9b1f5e87162ce1df"
+    },
+    {
       "path": "cards/google.2026-12-01-corrected-2026-10-30.card.json",
-      "sha256": "e97b20deafa87e2f5754e0dae52079fecdc5132cd0dcd061c06ee7da1dc6ca07"
+      "sha256": "abbd80469a4d8be4204cd5fff3d7a2d93fe2c285dd86bc865546ea0136f558c5"
     },
     {
       "path": "cards/google.2026-12-01.card.json",
@@ -121,7 +133,7 @@
     },
     {
       "path": "cards/google.2027-01-01-corrected-2026-10-30.card.json",
-      "sha256": "57dbacb03918482cafd1a96be2e281cc78561993702c7b6e2971ae18aa0f8c49"
+      "sha256": "007288c7f4a63eb6e2ccf1cd22f89a7093ed89ab96bda3127ca672918c24724a"
     },
     {
       "path": "cards/google.2027-01-01.card.json",

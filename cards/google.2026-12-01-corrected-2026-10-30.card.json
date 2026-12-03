@@ -34,11 +34,25 @@
         "sha256": "6bf2dfe375aed646d7c229cc4212c3e04e431d2f0a5b5f7e1d340e7f81c69608",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
+      "litellm-2026-12-02": {
+        "kind": "price_list",
+        "name": "LiteLLM model_prices_and_context_window.json",
+        "retrieved_at": "2026-12-02T21:45:41Z",
+        "sha256": "0a5df71e0e7b3483fded404f675a73ee3d5694d174768ffd42836397582b6ba4",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      },
       "models-dev": {
         "kind": "price_list",
         "name": "models.dev api.json",
         "retrieved_at": "2026-10-30T03:21:36Z",
         "sha256": "91bc2016796c905d15a6e2085fb902fca1a9b5944341ee49f50ac5a3276d011e",
+        "url": "https://models.dev/api.json"
+      },
+      "models-dev-2026-12-02": {
+        "kind": "price_list",
+        "name": "models.dev api.json",
+        "retrieved_at": "2026-12-02T21:45:40Z",
+        "sha256": "b7e55ec646b5ca6ec1672683fe4acfaa47d7d36b7115c09e0a77e12ccb2b1e27",
         "url": "https://models.dev/api.json"
       },
       "provider": {
@@ -75,6 +89,321 @@
     "version": "2026-12-01-corrected-2026-10-30"
   },
   "models": [
+    {
+      "attribute_values": {
+        "service_tier": [
+          "standard",
+          "fast",
+          "priority",
+          "flex"
+        ]
+      },
+      "components": [
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "3",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.15",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "15",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "provider"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.014",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "1.8",
+          "id": "fast",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "in": [
+              "fast",
+              "priority"
+            ]
+          }
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "0.5",
+          "id": "flex",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "eq": "flex"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gemini-4-neon"
+        ]
+      }
+    },
+    {
+      "attribute_values": {
+        "service_tier": [
+          "standard",
+          "fast",
+          "priority",
+          "flex"
+        ]
+      },
+      "components": [
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "1.5",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.075",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "7.5",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "provider"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.014",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "1.8",
+          "id": "fast",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "in": [
+              "fast",
+              "priority"
+            ]
+          }
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "0.5",
+          "id": "flex",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "eq": "flex"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gemini-4-hydrogen"
+        ]
+      }
+    },
+    {
+      "attribute_values": {
+        "service_tier": [
+          "standard",
+          "fast",
+          "priority",
+          "flex"
+        ]
+      },
+      "components": [
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "decision": {
+            "decided_on": "2026-11-15",
+            "evidence": "Input price | Not available | $2.00 through November 30, 2026. $4.00 starting December 1, 2026.",
+            "reason": "The price moved by more than half, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "large_change"
+          },
+          "id": "input",
+          "per": "1000000",
+          "price": "4",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "decision": {
+            "decided_on": "2026-11-15",
+            "evidence": "Context caching price | Not available | $0.10 through November 30, 2026. $0.20 starting December 1, 2026. Implicit caching only (explicit caching is not supported).",
+            "reason": "The price moved by more than half, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "large_change"
+          },
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.2",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "models-dev-2026-12-02",
+            "provider"
+          ],
+          "decision": {
+            "decided_on": "2026-11-15",
+            "evidence": "Output price (including thinking tokens) | Not available | $10.00 through November 30, 2026. $20.00 starting December 1, 2026.",
+            "reason": "The price moved by more than half, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "large_change"
+          },
+          "id": "output",
+          "per": "1000000",
+          "price": "20",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-02",
+            "provider"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.014",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "1.8",
+          "id": "fast",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "in": [
+              "fast",
+              "priority"
+            ]
+          }
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "0.5",
+          "id": "flex",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "eq": "flex"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gemini-4-carbon"
+        ]
+      }
+    },
     {
       "attribute_values": {
         "service_tier": [
