@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "0.6.2",
-    "tag": "v0.6.2",
-    "released_at": "2026-10-30T12:07:33Z"
+    "version": "0.6.4",
+    "tag": "v0.6.4",
+    "released_at": "2026-11-24T20:00:33Z"
   },
   "beta": {
     "version": "0.6.4",
@@ -10,8 +10,8 @@
     "released_at": "2026-11-24T20:00:33Z"
   },
   "bravehearts": {
-    "version": "0.6.5-beta.3",
-    "tag": "v0.6.5-beta.3",
-    "released_at": "2026-12-02T20:42:57Z"
+    "version": "0.6.5-beta.5",
+    "tag": "v0.6.5-beta.5",
+    "released_at": "2026-12-08T07:59:02Z"
   }
 }
