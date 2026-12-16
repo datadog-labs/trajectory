@@ -3,7 +3,7 @@
   "source": {
     "repository": "DataDog/trajectory",
     "path": "pricing/engine/ratecards",
-    "commit": "23cabfc4f3b956aa24f730660003522094d3e408"
+    "commit": "631209f0d048df6524938432586469b8fa055cb3"
   },
   "spec_version": "0.1.0",
   "files": [
@@ -160,6 +160,10 @@
       "sha256": "4e2357ef72ee69dd711c487067082254f90d25950d893873ac2ccdbb2e47f636"
     },
     {
+      "path": "cards/meta.2026-11-09.card.json",
+      "sha256": "7e0dda9eeecba5fc0054ab85239e35b81c7d35050602a087aad9522b9b9521f1"
+    },
+    {
       "path": "cards/meta.initial.card.json",
       "sha256": "7d4af41993b77535cecb644c44c72af67582cfebe55d1cb0465af0775734f39e"
     },
@@ -212,12 +216,24 @@
       "sha256": "620934a2f1f0a145abce5695f43762415de5ba3bb401f33c05f2cddd13ef3953"
     },
     {
+      "path": "cards/openai.2026-11-05.card.json",
+      "sha256": "bb6bbd5eca3bd4a4a10cdd0a16460ee506fc046003b761e53851b6f31d9f262a"
+    },
+    {
       "path": "cards/openai.2026-11-17.card.json",
-      "sha256": "01f0665e4954edae6ef58bdf8d18dacf78af6d389224674b46f68d8395112a11"
+      "sha256": "5747c8b327b11e950ef20bb66820fb54a719fb898fe36f2a385d198e88dc6878"
+    },
+    {
+      "path": "cards/openai.2026-11-24.card.json",
+      "sha256": "318ec3e50c7ce2060ed2c91f5be25fbeb169b2f8f5f34a1dbfd82079abf8cb57"
+    },
+    {
+      "path": "cards/openai.2026-12-11.card.json",
+      "sha256": "0ab2a2740848ed5e1cac6861b375fe12a71602eabdf5c83585796ce08bff4f0a"
     },
     {
       "path": "cards/openai.2027-03-01.card.json",
-      "sha256": "4aa7a6b2c511067e499c8f4a273b8e8534974a949e3765b4529ffcc4319e3c21"
+      "sha256": "b0fd5e88abc0b77121b46b93167312ae7c92b28aaa14995ed1fb10b437a93ce9"
     },
     {
       "path": "cards/openai.initial.card.json",

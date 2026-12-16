@@ -5724,6 +5724,241 @@
           "gpt-6.2-sol"
         ]
       }
+    },
+    {
+      "cache_write_lifetime": {
+        "component": "cache_write_30m",
+        "if_unspecified": "lower_bound"
+      },
+      "cache_write_lifetimes": [
+        "30m",
+        "12h"
+      ],
+      "components": [
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "20",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "2",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_write_30m",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "25",
+          "quantity": "cache_write_30m_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_write_12h",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "50",
+          "quantity": "cache_write_12h_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "100",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "provider"
+          ],
+          "decision": {
+            "decided_on": "2026-12-14",
+            "evidence": "Web search | Web search (incl. images) | $10.00 / 1k calls + Search content tokens billed at model rates.",
+            "reason": "Only one source states this price, so OpenAI's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "single_source"
+          },
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.01",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "cache_write_30m",
+            "cache_write_12h"
+          ],
+          "factor": "2",
+          "id": "long_context_input",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        },
+        {
+          "applies_to": [
+            "output"
+          ],
+          "factor": "1.5",
+          "id": "long_context_output",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gpt-6-cyber"
+        ]
+      }
+    },
+    {
+      "cache_write_lifetime": {
+        "component": "cache_write_30m",
+        "if_unspecified": "lower_bound"
+      },
+      "cache_write_lifetimes": [
+        "30m",
+        "12h"
+      ],
+      "components": [
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "8",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.4",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_write_30m",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "10",
+          "quantity": "cache_write_30m_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "cache_write_12h",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "20",
+          "quantity": "cache_write_12h_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "40",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm",
+            "provider"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.01",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "cache_write_30m",
+            "cache_write_12h"
+          ],
+          "factor": "2",
+          "id": "long_context_input",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        },
+        {
+          "applies_to": [
+            "output"
+          ],
+          "factor": "1.5",
+          "id": "long_context_output",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gpt-6.2-astra-law"
+        ]
+      }
     }
   ],
   "schema": "opentrajectory.rate_card/1"
