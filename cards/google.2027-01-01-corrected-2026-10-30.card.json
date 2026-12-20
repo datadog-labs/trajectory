@@ -41,6 +41,13 @@
         "sha256": "0a5df71e0e7b3483fded404f675a73ee3d5694d174768ffd42836397582b6ba4",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
+      "litellm-2026-12-19": {
+        "kind": "price_list",
+        "name": "LiteLLM model_prices_and_context_window.json",
+        "retrieved_at": "2026-12-19T06:00:50Z",
+        "sha256": "aaafd8593121a21337d30000ae8fbda7c9b260a169ba70f816798d5cc7849a54",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      },
       "models-dev": {
         "kind": "price_list",
         "name": "models.dev api.json",
@@ -53,6 +60,13 @@
         "name": "models.dev api.json",
         "retrieved_at": "2026-12-02T21:45:40Z",
         "sha256": "b7e55ec646b5ca6ec1672683fe4acfaa47d7d36b7115c09e0a77e12ccb2b1e27",
+        "url": "https://models.dev/api.json"
+      },
+      "models-dev-2026-12-19": {
+        "kind": "price_list",
+        "name": "models.dev api.json",
+        "retrieved_at": "2026-12-19T06:00:50Z",
+        "sha256": "8722f614f212fc5a5a212c656a3ae9866f27333a1858cd242ad76e122ebdbf3a",
         "url": "https://models.dev/api.json"
       },
       "provider": {
@@ -89,6 +103,103 @@
     "version": "2027-01-01-corrected-2026-10-30"
   },
   "models": [
+    {
+      "attribute_values": {
+        "service_tier": [
+          "standard",
+          "fast",
+          "priority",
+          "flex"
+        ]
+      },
+      "components": [
+        {
+          "backed_by": [
+            "litellm-2026-12-19",
+            "models-dev-2026-12-19",
+            "provider"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "1.5",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-19",
+            "models-dev-2026-12-19",
+            "provider"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.075",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-19",
+            "models-dev-2026-12-19",
+            "provider"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "7.5",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-19",
+            "provider"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.014",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "1.8",
+          "id": "fast",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "in": [
+              "fast",
+              "priority"
+            ]
+          }
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "output"
+          ],
+          "factor": "0.5",
+          "id": "flex",
+          "type": "multiplier",
+          "when": {
+            "attribute": "service_tier",
+            "eq": "flex"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gemini-helium"
+        ]
+      }
+    },
     {
       "attribute_values": {
         "service_tier": [
