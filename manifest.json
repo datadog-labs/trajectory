@@ -3,7 +3,7 @@
   "source": {
     "repository": "DataDog/trajectory",
     "path": "pricing/engine/ratecards",
-    "commit": "63b249779373a3807c8ada1edab72ea656462bbe"
+    "commit": "f376e804fd7c3c8a3929397ddc3c1db0d9cdaef9"
   },
   "spec_version": "0.1.0",
   "files": [
@@ -21,7 +21,7 @@
     },
     {
       "path": "aliases.json",
-      "sha256": "dddb4baeb7d305f69c8ab55956bb4103d72a9d029924e4d6f66f036c29ad4eeb"
+      "sha256": "104ce4204da3bf09771db58ce6864cd1250a261907ba25d95cb0c0fb28a288aa"
     },
     {
       "path": "cards/anthropic.2026-02-07.card.json",
@@ -66,6 +66,10 @@
     {
       "path": "cards/anthropic.2026-11-09.card.json",
       "sha256": "8221d2ae0a132a4841a4938f2876e961dcce6557298d017910ebc676c9a5f7e5"
+    },
+    {
+      "path": "cards/anthropic.2026-12-21.card.json",
+      "sha256": "601c84e81dc294d8a835de1eb509b0954dfbeb0f5816d42260eb0477db0befa2"
     },
     {
       "path": "cards/anthropic.initial.card.json",

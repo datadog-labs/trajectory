@@ -2,6 +2,114 @@
   "schema": "opentrajectory.model_aliases/1",
   "aliases": [
     {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-low"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "low"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-medium"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "medium"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-high"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "high"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-xhigh"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "xhigh"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-max"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "max"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-low-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "low", "speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-medium-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "medium", "speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-high-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "high", "speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-xhigh-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "xhigh", "speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-max-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "max", "speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6-fast"],
+      "client_sources": ["opencode"],
+      "attributes": {"speed_mode": "fast", "service_tier": "fast"}
+    },
+    {
+      "canonical": "claude-opus-5-6",
+      "ids": ["claude-opus-5-6_1m"],
+      "client_sources": ["claude-code"],
+      "attributes": {"context_mode": "1m"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6-low"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "low"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6-medium"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "medium"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6-high"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "high"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6-xhigh"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "xhigh"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6-max"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "max"}
+    },
+    {
+      "canonical": "claude-sonnet-5-6",
+      "ids": ["claude-sonnet-5-6_1m"],
+      "client_sources": ["claude-code"],
+      "attributes": {"context_mode": "1m"}
+    },
+    {
       "canonical": "claude-opus-5-5",
       "ids": ["claude-opus-5-5-medium"],
       "client_sources": ["cursor"],
@@ -543,10 +651,12 @@
       "ids": ["gpt-5.6-luna-max"],
       "attributes": {"thinking_mode": "max"}
     },
+    {"canonical": "claude-opus-5-6", "ids": ["claude-opus-5.6"]},
     {"canonical": "claude-opus-5-5", "ids": ["claude-opus-5.5"]},
     {"canonical": "claude-opus-4-5", "ids": ["claude-opus-4.5"]},
     {"canonical": "claude-opus-4-8", "ids": ["claude-opus-4.8"]},
     {"canonical": "claude-opus-4", "ids": ["claude-opus-4-0"]},
+    {"canonical": "claude-sonnet-5-6", "ids": ["claude-sonnet-5.6"]},
     {"canonical": "claude-sonnet-5-5", "ids": ["claude-sonnet-5.5"]},
     {"canonical": "claude-sonnet-4-6", "ids": ["claude-sonnet-4.6"]},
     {"canonical": "claude-3-7-sonnet", "ids": ["claude-sonnet-3-7"]},
@@ -576,6 +686,7 @@
     {"canonical": "claude-mythos-5-2", "ids": ["mythos-5.2"]},
     {"canonical": "claude-fable-5-1", "ids": ["fable-5.1"]},
     {"canonical": "claude-mythos-5-1", "ids": ["mythos-5.1"]},
+    {"canonical": "claude-opus-5-6", "ids": ["opus-5.6"]},
     {"canonical": "claude-opus-5-5", "ids": ["opus-5.5"]},
     {"canonical": "claude-opus-5", "ids": ["opus-5"]},
     {"canonical": "claude-opus-4-5", "ids": ["opus-4.5"]},
@@ -583,6 +694,7 @@
     {"canonical": "claude-opus-4-8", "ids": ["opus-4.8"]},
     {"canonical": "claude-opus-4", "ids": ["opus-4"]},
     {"canonical": "claude-sonnet-4-6", "ids": ["sonnet"]},
+    {"canonical": "claude-sonnet-5-6", "ids": ["sonnet-5.6"]},
     {"canonical": "claude-sonnet-5-5", "ids": ["sonnet-5.5"]},
     {"canonical": "claude-haiku-5-5", "ids": ["haiku-5.5"]},
     {"canonical": "claude-haiku-4-5", "ids": ["haiku"]},
