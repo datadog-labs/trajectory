@@ -61,6 +61,13 @@
         "sha256": "70a7588ce5053f6ef706b61fb9e799a42c40a3218474e382906cc44c6b037c74",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
+      "litellm-2026-12-25": {
+        "kind": "price_list",
+        "name": "LiteLLM model_prices_and_context_window.json",
+        "retrieved_at": "2026-12-25T16:05:41Z",
+        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      },
       "models-dev": {
         "kind": "price_list",
         "name": "models.dev api.json",
@@ -86,6 +93,12 @@
         "kind": "provider_page",
         "name": "OpenAI's pricing page",
         "retrieved_at": "2026-10-29T04:18:37Z",
+        "url": "https://developers.openai.com/api/docs/pricing"
+      },
+      "provider-2026-12-25": {
+        "kind": "provider_page",
+        "name": "OpenAI's pricing page",
+        "retrieved_at": "2026-12-25T16:40:00Z",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "provider-codex-mini-latest": {
@@ -4320,6 +4333,120 @@
       "match": {
         "ids": [
           "gpt-3.5-turbo"
+        ]
+      }
+    },
+    {
+      "cache_write_lifetime": {
+        "component": "cache_write_30m",
+        "if_unspecified": "lower_bound"
+      },
+      "cache_write_lifetimes": [
+        "30m",
+        "12h"
+      ],
+      "components": [
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "input",
+          "per": "1000000",
+          "price": "8",
+          "quantity": "uncached_input",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "cache_read",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "0.4",
+          "quantity": "cache_read_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "cache_write_30m",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "10",
+          "quantity": "cache_write_30m_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "cache_write_12h",
+          "if_absent": "skip",
+          "per": "1000000",
+          "price": "20",
+          "quantity": "cache_write_12h_input_tokens",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "output",
+          "per": "1000000",
+          "price": "40",
+          "quantity": "billable_output",
+          "type": "per_unit"
+        },
+        {
+          "backed_by": [
+            "litellm-2026-12-25",
+            "provider-2026-12-25"
+          ],
+          "id": "web_search",
+          "if_absent": "skip",
+          "per": "1",
+          "price": "0.01",
+          "quantity": "web_search_requests",
+          "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "cache_write_30m",
+            "cache_write_12h"
+          ],
+          "factor": "2",
+          "id": "long_context_input",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        },
+        {
+          "applies_to": [
+            "output"
+          ],
+          "factor": "1.5",
+          "id": "long_context_output",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        }
+      ],
+      "match": {
+        "ids": [
+          "gpt-6.3-astra-law"
         ]
       }
     }

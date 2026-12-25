@@ -3,7 +3,7 @@
   "source": {
     "repository": "DataDog/trajectory",
     "path": "pricing/engine/ratecards",
-    "commit": "8936494740921bca1d2a297b9a14328c2182463b"
+    "commit": "53f320cf5328d7e6a4a91d47bd9d6606928333b5"
   },
   "spec_version": "0.1.0",
   "files": [
@@ -181,79 +181,79 @@
     },
     {
       "path": "cards/openai.2026-07-09.card.json",
-      "sha256": "fcd19de818c04cb9e8d3e32c943c9a70a848bdaaff777b67357e8bc8455cddfe"
+      "sha256": "f70d980c333ee9d01e211aa5e8bb057b1e135a4b9107ad6ad8382f1b71ca402e"
     },
     {
       "path": "cards/openai.2026-07-30.card.json",
-      "sha256": "3bc0c7144fd05d43be15f9dd11b77e9ebab7bc73d7bc18239e28c2138188b4f5"
+      "sha256": "60198fb77f76d72fdb9847131fba77baa7334ece613ba7376d7296534788d86e"
     },
     {
       "path": "cards/openai.2026-08-05.card.json",
-      "sha256": "ab8544a8de6cf06ca56120ffaa8ede84a1817b77f7fc05d7477e4cfc87afba24"
+      "sha256": "61076ef14c503845e9feb0359ddbc23fced5afc335946fc012d675e5442d7ba8"
     },
     {
       "path": "cards/openai.2026-08-07.card.json",
-      "sha256": "06c4bf61ad4e7def03b7609e8737c73e09ac237d3a5c903fe7dac657e0416c49"
+      "sha256": "28d17be1bc0ca02ce9ae6377bb0e3e06bcc0f56998a1cc8b0414f9e014a8a89a"
     },
     {
       "path": "cards/openai.2026-08-21.card.json",
-      "sha256": "bcc3c0bc56943c2f0060baf3c347c92addd036c23976d08efdbf6dc47e701a61"
+      "sha256": "013f5bcbe148df9a9cffbaa66dd3ed97d723cedc5475a8ae0de9ba921d4fa4c5"
     },
     {
       "path": "cards/openai.2026-09-22.card.json",
-      "sha256": "8aa375e6e506ef7ab28089fa5525d4557e9039531cd11748c2f6294b91ea534b"
+      "sha256": "52bd1efdb18c56aa7e764ef77f536c973f714ecbb36b55813bffd15118614d8f"
     },
     {
       "path": "cards/openai.2026-09-29.card.json",
-      "sha256": "54360f5913acd170a2a8319993a0a0af3eb66f18bf74c689f4e0c391125a41d5"
+      "sha256": "bb0639be3c7d14dfeda433701444e2e5a8ea64ddfe81ff5f84a27853ab2f944d"
     },
     {
       "path": "cards/openai.2026-10-05.card.json",
-      "sha256": "fe8fde58a30fe027d3d9cc090fc3a809b4b96278512506946ca4acd526763f26"
+      "sha256": "b01a970d06f481614f5c6762b520e62129d585be4136bb06ed58f4178a1da10d"
     },
     {
       "path": "cards/openai.2026-10-08.card.json",
-      "sha256": "741d7d596c9acfc3531420fd754646bd54db2d5ce731b3746d05f1d2faa67d81"
+      "sha256": "79f49dd7a31d38a6456d8045666b098550875348f86efa6775692dbd58e975a3"
     },
     {
       "path": "cards/openai.2026-10-20.card.json",
-      "sha256": "795eb28a4c2012859c14801608fe3c9ec63331cab83f39cc0aa89103fe5c4cde"
+      "sha256": "b5380abcc0541498134d83d2184a50be505045c92b262f2fda3951a057f14b7c"
     },
     {
       "path": "cards/openai.2026-10-26.card.json",
-      "sha256": "fa0a427c906b9d73d823ae8ff05bb6cf8e4c726b936a2131bcbfb9b85a8e78d1"
+      "sha256": "d6c265b2d59af5ca57951972fe8f3d4319f435473717d51ba75343b22dcadbc9"
     },
     {
       "path": "cards/openai.2026-10-30.card.json",
-      "sha256": "620934a2f1f0a145abce5695f43762415de5ba3bb401f33c05f2cddd13ef3953"
+      "sha256": "f0197e86b19f8dd0bf1500d5011d2d2d58781511302c7962355da68ef4f56eda"
     },
     {
       "path": "cards/openai.2026-11-05.card.json",
-      "sha256": "bb6bbd5eca3bd4a4a10cdd0a16460ee506fc046003b761e53851b6f31d9f262a"
+      "sha256": "7788774e92ad93155c25f4c6c3fa7acbcfb89aeeabf8cb14274c7fe99eeac777"
     },
     {
       "path": "cards/openai.2026-11-17.card.json",
-      "sha256": "5747c8b327b11e950ef20bb66820fb54a719fb898fe36f2a385d198e88dc6878"
+      "sha256": "1ad5b1659c61deb369ce15500107f1a624f56d06129709e7a96f74e38bc9b69f"
     },
     {
       "path": "cards/openai.2026-11-24.card.json",
-      "sha256": "318ec3e50c7ce2060ed2c91f5be25fbeb169b2f8f5f34a1dbfd82079abf8cb57"
+      "sha256": "fb3e91d207cabd208045b49bc1bebd139ad74ad5198752742a514e0fe83c0255"
     },
     {
       "path": "cards/openai.2026-12-11.card.json",
-      "sha256": "0ab2a2740848ed5e1cac6861b375fe12a71602eabdf5c83585796ce08bff4f0a"
+      "sha256": "436e589cb213b4ce9f74182a17841be63b43471a0713432bd24a52dd6d78af12"
     },
     {
       "path": "cards/openai.2026-12-21.card.json",
-      "sha256": "da8514436325f245b4534b5897f0351b66e07e41927a30861da92362481723ec"
+      "sha256": "06d90f161d94d199c5b225e52f391d66e265e0de9ef7ca50c55feb13c9f84c2e"
     },
     {
       "path": "cards/openai.2027-03-01.card.json",
-      "sha256": "d5bb1f5fe9812139c18c50a378d7eac204b126c78e97089f2fb00e077b41aca7"
+      "sha256": "207526539c4649b804353370b3a7f20c4a42372f18a8caf02620911b2b4d9340"
     },
     {
       "path": "cards/openai.initial.card.json",
-      "sha256": "ab81d045f0d000c04c910d40390a7026356c1e194627eeda83d8c36b76bc87f8"
+      "sha256": "d163095a24a5dc53d42bd624f9303c2cc339d366c0e06e2207834a7b43853e02"
     },
     {
       "path": "cards/xai.2026-03-10.card.json",
