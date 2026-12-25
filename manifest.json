@@ -3,7 +3,7 @@
   "source": {
     "repository": "DataDog/trajectory",
     "path": "pricing/engine/ratecards",
-    "commit": "69520989718fa101ca24daff326279a0a03c1703"
+    "commit": "8936494740921bca1d2a297b9a14328c2182463b"
   },
   "spec_version": "0.1.0",
   "files": [
@@ -244,8 +244,12 @@
       "sha256": "0ab2a2740848ed5e1cac6861b375fe12a71602eabdf5c83585796ce08bff4f0a"
     },
     {
+      "path": "cards/openai.2026-12-21.card.json",
+      "sha256": "da8514436325f245b4534b5897f0351b66e07e41927a30861da92362481723ec"
+    },
+    {
       "path": "cards/openai.2027-03-01.card.json",
-      "sha256": "b0fd5e88abc0b77121b46b93167312ae7c92b28aaa14995ed1fb10b437a93ce9"
+      "sha256": "d5bb1f5fe9812139c18c50a378d7eac204b126c78e97089f2fb00e077b41aca7"
     },
     {
       "path": "cards/openai.initial.card.json",
