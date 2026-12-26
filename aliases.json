@@ -111,6 +111,12 @@
     },
     {
       "canonical": "claude-opus-5-5",
+      "ids": ["claude-opus-5-5-low"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "low"}
+    },
+    {
+      "canonical": "claude-opus-5-5",
       "ids": ["claude-opus-5-5-medium"],
       "client_sources": ["cursor"],
       "attributes": {"thinking_mode": "medium"}
@@ -132,6 +138,12 @@
       "ids": ["claude-opus-5-5-max"],
       "client_sources": ["cursor"],
       "attributes": {"thinking_mode": "max"}
+    },
+    {
+      "canonical": "claude-opus-5-5",
+      "ids": ["claude-opus-5-5-low-fast"],
+      "client_sources": ["cursor"],
+      "attributes": {"thinking_mode": "low", "speed_mode": "fast", "service_tier": "fast"}
     },
     {
       "canonical": "claude-opus-5-5",
