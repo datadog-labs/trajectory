@@ -26,11 +26,25 @@
         "sha256": "f41075aab069a7dc378f83b7586523f72682a6c9860b23a89ad0b57c073aec41",
         "url": "https://raw.githubusercontent.com/pydantic/genai-prices/main/prices/data.json"
       },
+      "genai-prices-2": {
+        "kind": "price_list",
+        "name": "pydantic genai-prices prices/data.json",
+        "retrieved_at": "2026-12-26T00:21:54Z",
+        "sha256": "f41075aab069a7dc378f83b7586523f72682a6c9860b23a89ad0b57c073aec41",
+        "url": "https://raw.githubusercontent.com/pydantic/genai-prices/main/prices/data.json"
+      },
       "litellm": {
         "kind": "price_list",
         "name": "LiteLLM model_prices_and_context_window.json",
         "retrieved_at": "2026-10-29T04:24:54Z",
         "sha256": "c8f693745f2c07a5a6b4d517b41cb1c81f81d68e62672bdd6b71fa78ade4c2ee",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      },
+      "litellm-2": {
+        "kind": "price_list",
+        "name": "LiteLLM model_prices_and_context_window.json",
+        "retrieved_at": "2026-12-26T00:21:54Z",
+        "sha256": "50ce0cc916f76939847f4d8bea15fa6d15ccce9d5d9fce0a90b1bd02367fbfbd",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "litellm-2026-10-27": {
@@ -68,6 +82,13 @@
         "sha256": "6eb50cf3e7ac77ac156d2a54ba948ed24703bb33380ccf8a2696638377c3e3e9",
         "url": "https://models.dev/api.json"
       },
+      "models-dev-2": {
+        "kind": "price_list",
+        "name": "models.dev api.json",
+        "retrieved_at": "2026-12-26T00:21:53Z",
+        "sha256": "45f5a84639de3e5d6e2542bd90532968b11e8e77ccd1ed9971f49a520f7c4e0a",
+        "url": "https://models.dev/api.json"
+      },
       "models-dev-2026-10-27": {
         "kind": "price_list",
         "name": "models.dev api.json",
@@ -79,6 +100,12 @@
         "kind": "provider_page",
         "name": "OpenAI's pricing page",
         "retrieved_at": "2026-11-05T12:00:00Z",
+        "url": "https://developers.openai.com/api/docs/pricing"
+      },
+      "provider-2": {
+        "kind": "provider_page",
+        "name": "OpenAI's pricing page",
+        "retrieved_at": "2026-12-26T00:20:00Z",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "provider-2026-12-25": {
@@ -392,6 +419,33 @@
           "price": "0.01",
           "quantity": "web_search_requests",
           "type": "per_unit"
+        },
+        {
+          "applies_to": [
+            "input",
+            "cache_read",
+            "cache_write_30m",
+            "cache_write_12h"
+          ],
+          "factor": "2",
+          "id": "long_context_input",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
+        },
+        {
+          "applies_to": [
+            "output"
+          ],
+          "factor": "1.5",
+          "id": "long_context_output",
+          "type": "multiplier",
+          "when": {
+            "gt": "272000",
+            "quantity": "prompt_size"
+          }
         }
       ],
       "match": {
@@ -1081,95 +1135,67 @@
       "components": [
         {
           "backed_by": [
-            "litellm-2026-10-27",
-            "models-dev-2026-10-27",
-            "provider"
+            "genai-prices-2",
+            "litellm-2",
+            "models-dev-2",
+            "provider-2"
           ],
-          "decision": {
-            "decided_on": "2026-10-22",
-            "evidence": "gpt-5.6-sol | $4.00 | $20.00 | $0.40 | $5.00 | $10.00",
-            "reason": "The sources disagree on this price, so OpenAI's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
-          },
           "id": "input",
           "per": "1000000",
-          "price": "4",
+          "price": "5",
           "quantity": "uncached_input",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-10-27",
-            "models-dev-2026-10-27",
-            "provider"
+            "genai-prices-2",
+            "litellm-2",
+            "models-dev-2",
+            "provider-2"
           ],
-          "decision": {
-            "decided_on": "2026-10-22",
-            "evidence": "gpt-5.6-sol | $4.00 | $20.00 | $0.40 | $5.00 | $10.00",
-            "reason": "The sources disagree on this price, so OpenAI's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
-          },
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "0.4",
+          "price": "0.5",
           "quantity": "cache_read_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-10-27",
-            "models-dev-2026-10-27",
-            "provider"
+            "genai-prices-2",
+            "litellm-2",
+            "models-dev-2",
+            "provider-2"
           ],
-          "decision": {
-            "decided_on": "2026-10-22",
-            "evidence": "gpt-5.6-sol | $4.00 | $20.00 | $0.40 | $5.00 | $10.00",
-            "reason": "The sources disagree on this price, so OpenAI's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
-          },
           "id": "cache_write_30m",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "5",
+          "price": "6.25",
           "quantity": "cache_write_30m_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-10-27",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "cache_write_12h",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "10",
+          "price": "12.5",
           "quantity": "cache_write_12h_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-10-27",
-            "models-dev-2026-10-27",
-            "provider"
+            "genai-prices-2",
+            "litellm-2",
+            "models-dev-2",
+            "provider-2"
           ],
-          "decision": {
-            "decided_on": "2026-10-22",
-            "evidence": "gpt-5.6-sol | $4.00 | $20.00 | $0.40 | $5.00 | $10.00",
-            "reason": "The sources disagree on this price, so OpenAI's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
-          },
           "id": "output",
           "per": "1000000",
-          "price": "20",
+          "price": "30",
           "quantity": "billable_output",
           "type": "per_unit"
         },
@@ -1905,59 +1931,59 @@
       "components": [
         {
           "backed_by": [
-            "litellm-2026-11-05",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "input",
           "per": "1000000",
-          "price": "15",
+          "price": "10",
           "quantity": "uncached_input",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-11-05",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "1.5",
+          "price": "1",
           "quantity": "cache_read_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-11-05",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "cache_write_30m",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "18.75",
+          "price": "12.5",
           "quantity": "cache_write_30m_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-11-05",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "cache_write_12h",
           "if_absent": "skip",
           "per": "1000000",
-          "price": "37.5",
+          "price": "25",
           "quantity": "cache_write_12h_input_tokens",
           "type": "per_unit"
         },
         {
           "backed_by": [
-            "litellm-2026-11-05",
-            "provider"
+            "litellm-2",
+            "provider-2"
           ],
           "id": "output",
           "per": "1000000",
-          "price": "75",
+          "price": "50",
           "quantity": "billable_output",
           "type": "per_unit"
         },
