@@ -49,8 +49,8 @@
       "provider-model-deprecations": {
         "kind": "provider_page",
         "name": "Anthropic's model-deprecations page",
-        "retrieved_at": "2026-10-26T15:11:12Z",
-        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations#model-status"
+        "retrieved_at": "2026-12-25T07:02:09Z",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
       },
       "provider-web-search-tool": {
         "kind": "provider_page",
@@ -2085,6 +2085,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "input",
           "per": "1000000",
           "price": "3",
@@ -2097,6 +2105,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
@@ -2110,6 +2126,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "cache_write_5m",
           "if_absent": "skip",
           "per": "1000000",
@@ -2122,6 +2146,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "cache_write_1h",
           "if_absent": "skip",
           "per": "1000000",
@@ -2135,6 +2167,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "output",
           "per": "1000000",
           "price": "15",
@@ -2147,6 +2187,14 @@
             "provider",
             "provider-web-search-tool"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+            "reason": "Anthropic has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-model-deprecations",
+            "why": "deprecated"
+          },
           "id": "web_search",
           "if_absent": "skip",
           "per": "1",

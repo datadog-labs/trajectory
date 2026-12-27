@@ -52,6 +52,12 @@
         "retrieved_at": "2026-10-26T15:15:42Z",
         "url": "https://ai.google.dev/gemini-api/docs/changelog#09-29-2025"
       },
+      "provider-deprecations": {
+        "kind": "provider_page",
+        "name": "Google's deprecations page",
+        "retrieved_at": "2026-12-25T07:02:09Z",
+        "url": "https://aistudio.google.com/docs/deprecations"
+      },
       "provider-gemini-2-0-flash": {
         "kind": "provider_page",
         "name": "Google's gemini-2.0-flash page",
@@ -478,6 +484,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-4-argon` | October 13, 2026 | December 15, 2026 | `gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. Use `gemini-4-neon` for faster responses.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "input",
           "per": "1000000",
           "price": "4",
@@ -490,6 +504,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-4-argon` | October 13, 2026 | December 15, 2026 | `gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. Use `gemini-4-neon` for faster responses.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
@@ -503,6 +525,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-4-argon` | October 13, 2026 | December 15, 2026 | `gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. Use `gemini-4-neon` for faster responses.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "output",
           "per": "1000000",
           "price": "20",
@@ -514,6 +544,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-4-argon` | October 13, 2026 | December 15, 2026 | `gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. Use `gemini-4-neon` for faster responses.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "web_search",
           "if_absent": "skip",
           "per": "1",
@@ -575,6 +613,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-10-26",
+            "evidence": "Input price | Free of charge | $0.75 through December 31, 2026. $1.50 starting January 1, 2027.",
+            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "disputed"
+          },
           "id": "input",
           "per": "1000000",
           "price": "0.75",
@@ -587,6 +633,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-10-26",
+            "evidence": "Context caching price | Free of charge | $0.075 through December 31, 2026. $0.15 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "disputed"
+          },
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
@@ -600,6 +654,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-10-26",
+            "evidence": "Output price (including thinking tokens) | Free of charge | $3.75 through December 31, 2026. $7.50 starting January 1, 2027.",
+            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
+            "rule": "R1",
+            "source": "provider",
+            "why": "disputed"
+          },
           "id": "output",
           "per": "1000000",
           "price": "3.75",
@@ -1472,12 +1534,12 @@
             "provider"
           ],
           "decision": {
-            "decided_on": "2026-10-26",
-            "evidence": "Input price | Free of charge | $1.25, prompts <= 200k tokens $2.50, prompts > 200k tokens",
-            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-pro` | June 17, 2025 | December 1, 2026 | `gemini-3.8-flash` (`gemini-2.5-pro` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.8-flash`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
           },
           "id": "input",
           "per": "1000000",
@@ -1492,12 +1554,12 @@
             "provider"
           ],
           "decision": {
-            "decided_on": "2026-10-22",
-            "evidence": "Context caching price | Not available | $0.125, prompts <= 200k tokens",
-            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-pro` | June 17, 2025 | December 1, 2026 | `gemini-3.8-flash` (`gemini-2.5-pro` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.8-flash`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
           },
           "id": "cache_read",
           "if_absent": "skip",
@@ -1513,12 +1575,12 @@
             "provider"
           ],
           "decision": {
-            "decided_on": "2026-10-26",
-            "evidence": "Output price (including thinking tokens) | Free of charge | $10.00, prompts <= 200k tokens $15.00, prompts > 200k",
-            "reason": "The sources disagree on this price, so Google's own pricing page decides it (rule R1).",
-            "rule": "R1",
-            "source": "provider",
-            "why": "disputed"
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-pro` | June 17, 2025 | December 1, 2026 | `gemini-3.8-flash` (`gemini-2.5-pro` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.8-flash`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
           },
           "id": "output",
           "per": "1000000",
@@ -1531,6 +1593,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-pro` | June 17, 2025 | December 1, 2026 | `gemini-3.8-flash` (`gemini-2.5-pro` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.8-flash`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "web_search",
           "if_absent": "skip",
           "per": "1",
@@ -1716,6 +1786,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-flash` | June 17, 2025 | December 1, 2026 | `gemini-3.5-flash-lite` (`gemini-2.5-flash` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.5-flash-lite`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "input",
           "per": "1000000",
           "price": "0.3",
@@ -1729,6 +1807,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-flash` | June 17, 2025 | December 1, 2026 | `gemini-3.5-flash-lite` (`gemini-2.5-flash` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.5-flash-lite`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "cache_read",
           "if_absent": "skip",
           "per": "1000000",
@@ -1743,6 +1829,14 @@
             "models-dev",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-flash` | June 17, 2025 | December 1, 2026 | `gemini-3.5-flash-lite` (`gemini-2.5-flash` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.5-flash-lite`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "output",
           "per": "1000000",
           "price": "2.5",
@@ -1754,6 +1848,14 @@
             "litellm",
             "provider"
           ],
+          "decision": {
+            "decided_on": "2026-12-25",
+            "evidence": "`gemini-2.5-flash` | June 17, 2025 | December 1, 2026 | `gemini-3.5-flash-lite` (`gemini-2.5-flash` is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to `gemini-3.5-flash-lite`.)",
+            "reason": "Google has retired or deprecated this model, so the card keeps the last price it had (rule R3).",
+            "rule": "R3",
+            "source": "provider-deprecations",
+            "why": "deprecated"
+          },
           "id": "web_search",
           "if_absent": "skip",
           "per": "1",
