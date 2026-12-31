@@ -5,13 +5,13 @@
     "released_at": "2026-11-24T20:00:33Z"
   },
   "beta": {
-    "version": "0.6.7-beta.11",
-    "tag": "v0.6.7-beta.11",
-    "released_at": "2026-12-30T06:48:06Z"
+    "version": "0.6.7-beta.14",
+    "tag": "v0.6.7-beta.14",
+    "released_at": "2026-12-31T14:29:03Z"
   },
   "bravehearts": {
-    "version": "0.6.7-beta.11",
-    "tag": "v0.6.7-beta.11",
-    "released_at": "2026-12-30T06:48:06Z"
+    "version": "0.6.7-beta.14",
+    "tag": "v0.6.7-beta.14",
+    "released_at": "2026-12-31T14:29:03Z"
   }
 }
